@@ -1,0 +1,1327 @@
+[
+  {
+    "n": 1,
+    "key": "gilbert1995",
+    "authors": "Nigel Gilbert and Rosaria Conte, eds.",
+    "title": "Artificial Societies. The Computer Simulation of Social Life",
+    "book": true,
+    "details": [
+      "London, UCL Press"
+    ],
+    "year": "1995",
+    "links": []
+  },
+  {
+    "n": 2,
+    "key": "epstein1996",
+    "authors": "Joshua M. Epstein and Robert Axtell",
+    "title": "Growing Artificial Societies. Social Science from the Bottom Up",
+    "book": true,
+    "details": [
+      "Brookings Institution Press, MIT Press"
+    ],
+    "year": "1996",
+    "links": []
+  },
+  {
+    "n": 3,
+    "key": "subramaniam2025",
+    "authors": "Vighnesh Subramaniam et al.",
+    "title": "Multiagent Finetuning. Self Improvement with Diverse Reasoning Chains",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2501.05707",
+        "href": "https://arxiv.org/abs/2501.05707"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "key": "xue2026",
+    "authors": "Xiangyuan Xue et al.",
+    "title": "CoMAS. Co-Evolving Multi-Agent Systems via Interaction Rewards",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2510.08529",
+        "href": "https://arxiv.org/abs/2510.08529"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "key": "zhou2025",
+    "authors": "Xiangxin Zhou et al.",
+    "title": "Reinforcing General Reasoning without Verifiers",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2505.21493",
+        "href": "https://arxiv.org/abs/2505.21493"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "key": "yu2025",
+    "authors": "Tianyu Yu et al.",
+    "title": "RLPR. Extrapolating RLVR to General Domains without Verifiers",
+    "book": true,
+    "details": [],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2506.18254",
+        "href": "https://arxiv.org/abs/2506.18254"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "key": "vanvalen1973",
+    "authors": "Leigh Van Valen",
+    "title": "A New Evolutionary Law",
+    "book": false,
+    "details": [
+      "Evolutionary Theory 1",
+      "pp. 1–30"
+    ],
+    "year": "1973",
+    "links": []
+  },
+  {
+    "n": 8,
+    "key": "brown1956",
+    "authors": "William L. Brown and Edward O. Wilson",
+    "title": "Character Displacement",
+    "book": false,
+    "details": [
+      "Systematic Zoology 5.2",
+      "pp. 49–64"
+    ],
+    "year": "1956",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.2307/2411924"
+      }
+    ]
+  },
+  {
+    "n": 9,
+    "key": "cui2025",
+    "authors": "Ganqu Cui et al.",
+    "title": "The Entropy Mechanism of Reinforcement Learning for Reasoning Language Models",
+    "book": true,
+    "details": [],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2505.22617",
+        "href": "https://arxiv.org/abs/2505.22617"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "key": "hu2022",
+    "authors": "Edward J. Hu et al.",
+    "title": "LoRA. Low-Rank Adaptation of Large Language Models",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2022",
+    "links": []
+  },
+  {
+    "n": 11,
+    "key": "qwen2024",
+    "authors": "Qwen Team",
+    "title": "Qwen2.5 Technical Report",
+    "book": true,
+    "details": [],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2412.15115",
+        "href": "https://arxiv.org/abs/2412.15115"
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "key": "ahmadian2024",
+    "authors": "Arash Ahmadian et al.",
+    "title": "Back to Basics. Revisiting REINFORCE-Style Optimization for Learning from Human Feedback in LLMs",
+    "book": false,
+    "details": [
+      "In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics",
+      "pp. 12248–12267"
+    ],
+    "year": "2024",
+    "links": []
+  },
+  {
+    "n": 13,
+    "key": "smartvote",
+    "authors": "Politools – Political Research Network",
+    "title": "smartvote",
+    "book": true,
+    "details": [
+      "Swiss voting advice application"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "www.smartvote.ch",
+        "href": "https://www.smartvote.ch"
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "key": "wang2025",
+    "authors": "Shenzhi Wang et al.",
+    "title": "Beyond the 80/20 Rule. High-Entropy Minority Tokens Drive Effective Reinforcement Learning for LLM Reasoning",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems, Vol. 38"
+    ],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2506.01939",
+        "href": "https://arxiv.org/abs/2506.01939"
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "key": "liu2025",
+    "authors": "Zichen Liu et al.",
+    "title": "Understanding R1-Zero-Like Training. A Critical Perspective",
+    "book": true,
+    "details": [],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2503.20783",
+        "href": "https://arxiv.org/abs/2503.20783"
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "key": "darwin1859",
+    "authors": "Charles Darwin",
+    "title": "On the Origin of Species by Means of Natural Selection. Or the Preservation of Favoured Races in the Struggle for Life",
+    "book": true,
+    "details": [
+      "London, John Murray"
+    ],
+    "year": "1859",
+    "links": []
+  },
+  {
+    "n": 17,
+    "key": "malthus1798",
+    "authors": "Thomas Robert Malthus",
+    "title": "An Essay on the Principle of Population",
+    "book": true,
+    "details": [
+      "London, J. Johnson"
+    ],
+    "year": "1798",
+    "links": []
+  },
+  {
+    "n": 18,
+    "key": "lotka1925",
+    "authors": "Alfred J. Lotka",
+    "title": "Elements of Physical Biology",
+    "book": true,
+    "details": [
+      "Baltimore, Williams & Wilkins"
+    ],
+    "year": "1925",
+    "links": []
+  },
+  {
+    "n": 19,
+    "key": "volterra1926",
+    "authors": "Vito Volterra",
+    "title": "Fluctuations in the Abundance of a Species Considered Mathematically",
+    "book": false,
+    "details": [
+      "Nature 118",
+      "pp. 558–560"
+    ],
+    "year": "1926",
+    "links": []
+  },
+  {
+    "n": 20,
+    "key": "ehrlich1964",
+    "authors": "Paul R. Ehrlich and Peter H. Raven",
+    "title": "Butterflies and Plants. A Study in Coevolution",
+    "book": false,
+    "details": [
+      "Evolution 18.4",
+      "pp. 586–608"
+    ],
+    "year": "1964",
+    "links": []
+  },
+  {
+    "n": 21,
+    "key": "smith1776",
+    "authors": "Adam Smith",
+    "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+    "book": true,
+    "details": [
+      "London, W. Strahan, T. Cadell"
+    ],
+    "year": "1776",
+    "links": []
+  },
+  {
+    "n": 22,
+    "key": "vonneumann1944",
+    "authors": "John Neumann and Oskar Morgenstern",
+    "title": "Theory of Games and Economic Behavior",
+    "book": true,
+    "details": [
+      "Princeton, Princeton University Press"
+    ],
+    "year": "1944",
+    "links": []
+  },
+  {
+    "n": 23,
+    "key": "vonneumann1951",
+    "authors": "John Neumann",
+    "title": "The General and Logical Theory of Automata",
+    "book": false,
+    "details": [
+      "In Cerebral Mechanisms in Behavior",
+      "pp. 1–31"
+    ],
+    "year": "1951",
+    "links": []
+  },
+  {
+    "n": 24,
+    "key": "vonneumann1966",
+    "authors": "John Neumann",
+    "title": "Theory of Self-Reproducing Automata",
+    "book": true,
+    "details": [
+      "Urbana, University of Illinois Press"
+    ],
+    "year": "1966",
+    "links": []
+  },
+  {
+    "n": 25,
+    "key": "turing1950",
+    "authors": "Alan M. Turing",
+    "title": "Computing Machinery and Intelligence",
+    "book": false,
+    "details": [
+      "Mind 59.236",
+      "pp. 433–460"
+    ],
+    "year": "1950",
+    "links": []
+  },
+  {
+    "n": 26,
+    "key": "turing1952",
+    "authors": "Alan M. Turing",
+    "title": "The Chemical Basis of Morphogenesis",
+    "book": false,
+    "details": [
+      "Philosophical Transactions of the Royal Society of London. Series B, Biological Sciences 237.641",
+      "pp. 37–72"
+    ],
+    "year": "1952",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1098/rstb.1952.0012"
+      }
+    ]
+  },
+  {
+    "n": 27,
+    "key": "wiener1948",
+    "authors": "Norbert Wiener",
+    "title": "Cybernetics. Or Control and Communication in the Animal and the Machine",
+    "book": true,
+    "details": [
+      "Paris, Hermann & Cie"
+    ],
+    "year": "1948",
+    "links": []
+  },
+  {
+    "n": 28,
+    "key": "barricelli1962",
+    "authors": "Nils Aall Barricelli",
+    "title": "Numerical Testing of Evolution Theories. Part I: Theoretical Introduction and Basic Tests",
+    "book": false,
+    "details": [
+      "Acta Biotheoretica 16.1–2",
+      "pp. 69–98"
+    ],
+    "year": "1962",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1007/BF01556771"
+      }
+    ]
+  },
+  {
+    "n": 29,
+    "key": "gardner1970",
+    "authors": "Martin Gardner",
+    "title": "Mathematical Games. The Fantastic Combinations of John Conway's New Solitaire Game ``Life''",
+    "book": false,
+    "details": [
+      "Scientific American 223.4",
+      "pp. 120–123"
+    ],
+    "year": "1970",
+    "links": []
+  },
+  {
+    "n": 30,
+    "key": "sakoda1971",
+    "authors": "James M. Sakoda",
+    "title": "The Checkerboard Model of Social Interaction",
+    "book": false,
+    "details": [
+      "Journal of Mathematical Sociology 1.1",
+      "pp. 119–132"
+    ],
+    "year": "1971",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1080/0022250X.1971.9989791"
+      }
+    ]
+  },
+  {
+    "n": 31,
+    "key": "schelling1971",
+    "authors": "Thomas C. Schelling",
+    "title": "Dynamic Models of Segregation",
+    "book": false,
+    "details": [
+      "Journal of Mathematical Sociology 1.2",
+      "pp. 143–186"
+    ],
+    "year": "1971",
+    "links": []
+  },
+  {
+    "n": 32,
+    "key": "schelling1978",
+    "authors": "Thomas C. Schelling",
+    "title": "Micromotives and Macrobehavior",
+    "book": true,
+    "details": [
+      "New York, W. W. Norton"
+    ],
+    "year": "1978",
+    "links": []
+  },
+  {
+    "n": 33,
+    "key": "hegselmann2017",
+    "authors": "Rainer Hegselmann",
+    "title": "Thomas C. Schelling and James M. Sakoda. The Intellectual, Technical, and Social History of a Model",
+    "book": false,
+    "details": [
+      "Journal of Artificial Societies and Social Simulation 20.3",
+      "pp. 15"
+    ],
+    "year": "2017",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.18564/jasss.3511"
+      }
+    ]
+  },
+  {
+    "n": 34,
+    "key": "park2025maporl",
+    "authors": "Chanwoo Park et al.",
+    "title": "MAPoRL. Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning",
+    "book": false,
+    "details": [
+      "In Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "pp. 30215–30248"
+    ],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2502.18439",
+        "href": "https://arxiv.org/abs/2502.18439"
+      }
+    ]
+  },
+  {
+    "n": 35,
+    "key": "liu2025spiral",
+    "authors": "Bo Liu et al.",
+    "title": "SPIRAL. Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2506.24119",
+        "href": "https://arxiv.org/abs/2506.24119"
+      }
+    ]
+  },
+  {
+    "n": 36,
+    "key": "chen2024",
+    "authors": "Zixiang Chen et al.",
+    "title": "Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models",
+    "book": false,
+    "details": [
+      "In International Conference on Machine Learning (ICML)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2401.01335",
+        "href": "https://arxiv.org/abs/2401.01335"
+      }
+    ]
+  },
+  {
+    "n": 37,
+    "key": "yuan2024",
+    "authors": "Weizhe Yuan et al.",
+    "title": "Self-Rewarding Language Models",
+    "book": false,
+    "details": [
+      "In International Conference on Machine Learning (ICML)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2401.10020",
+        "href": "https://arxiv.org/abs/2401.10020"
+      }
+    ]
+  },
+  {
+    "n": 38,
+    "key": "park2023",
+    "authors": "Joon Sung Park et al.",
+    "title": "Generative Agents. Interactive Simulacra of Human Behavior",
+    "book": false,
+    "details": [
+      "In Proceedings of the 36th Annual ACM Symposium on User Interface Software and Technology (UIST)"
+    ],
+    "year": "2023",
+    "links": [
+      {
+        "label": "arXiv:2304.03442",
+        "href": "https://arxiv.org/abs/2304.03442"
+      }
+    ]
+  },
+  {
+    "n": 39,
+    "key": "du2024",
+    "authors": "Yilun Du et al.",
+    "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+    "book": false,
+    "details": [
+      "In International Conference on Machine Learning (ICML)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2305.14325",
+        "href": "https://arxiv.org/abs/2305.14325"
+      }
+    ]
+  },
+  {
+    "n": 40,
+    "key": "kong2026",
+    "authors": "Weiyi Kong et al.",
+    "title": "Multi-Large Language Model Systems Exhibit Robust Semantic Collapse",
+    "book": false,
+    "details": [
+      "Nature Machine Intelligence"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1038/s42256-026-01345-2"
+      },
+      {
+        "label": "arXiv:2605.17193",
+        "href": "https://arxiv.org/abs/2605.17193"
+      }
+    ]
+  },
+  {
+    "n": 41,
+    "key": "zhao2025",
+    "authors": "Xuandong Zhao et al.",
+    "title": "Learning to Reason without External Rewards",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2505.19590",
+        "href": "https://arxiv.org/abs/2505.19590"
+      }
+    ]
+  },
+  {
+    "n": 42,
+    "key": "agarwal2025",
+    "authors": "Shivam Agarwal et al.",
+    "title": "The Unreasonable Effectiveness of Entropy Minimization in LLM Reasoning",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems, Vol. 38"
+    ],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2505.15134",
+        "href": "https://arxiv.org/abs/2505.15134"
+      }
+    ]
+  },
+  {
+    "n": 43,
+    "key": "schmidhuber1991",
+    "authors": "Jürgen Schmidhuber",
+    "title": "A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers",
+    "book": false,
+    "details": [
+      "In From Animals to Animats. Proceedings of the First International Conference on Simulation of Adaptive Behavior",
+      "pp. 222–227"
+    ],
+    "year": "1991",
+    "links": []
+  },
+  {
+    "n": 44,
+    "key": "pathak2017",
+    "authors": "Deepak Pathak et al.",
+    "title": "Curiosity-Driven Exploration by Self-Supervised Prediction",
+    "book": false,
+    "details": [
+      "In International Conference on Machine Learning (ICML)"
+    ],
+    "year": "2017",
+    "links": [
+      {
+        "label": "arXiv:1705.05363",
+        "href": "https://arxiv.org/abs/1705.05363"
+      }
+    ]
+  },
+  {
+    "n": 45,
+    "key": "shanahan2023",
+    "authors": "Murray Shanahan, Kyle McDonell and Laria Reynolds",
+    "title": "Role Play with Large Language Models",
+    "book": false,
+    "details": [
+      "Nature 623.7987",
+      "pp. 493–498"
+    ],
+    "year": "2023",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1038/s41586-023-06647-8"
+      }
+    ]
+  },
+  {
+    "n": 46,
+    "key": "chen2025persona",
+    "authors": "Runjin Chen et al.",
+    "title": "Persona Vectors. Monitoring and Controlling Character Traits in Language Models",
+    "book": true,
+    "details": [],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2507.21509",
+        "href": "https://arxiv.org/abs/2507.21509"
+      }
+    ]
+  },
+  {
+    "n": 47,
+    "key": "betley2025",
+    "authors": "Jan Betley et al.",
+    "title": "Emergent Misalignment. Narrow Finetuning Can Produce Broadly Misaligned LLMs",
+    "book": false,
+    "details": [
+      "In Proceedings of the 42nd International Conference on Machine Learning (ICML), Vol. 267",
+      "pp. 4043–4068"
+    ],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2502.17424",
+        "href": "https://arxiv.org/abs/2502.17424"
+      }
+    ]
+  },
+  {
+    "n": 48,
+    "key": "santurkar2023",
+    "authors": "Shibani Santurkar et al.",
+    "title": "Whose Opinions Do Language Models Reflect?",
+    "book": false,
+    "details": [
+      "In Proceedings of the 40th International Conference on Machine Learning, Vol. 202",
+      "pp. 29971–30004"
+    ],
+    "year": "2023",
+    "links": []
+  },
+  {
+    "n": 49,
+    "key": "hartmann2023",
+    "authors": "Jochen Hartmann, Jasper Schwenzow and Maximilian Witte",
+    "title": "The Political Ideology of Conversational AI. Converging Evidence on ChatGPT's Pro-Environmental, Left-Libertarian Orientation",
+    "book": true,
+    "details": [],
+    "year": "2023",
+    "links": [
+      {
+        "label": "arXiv:2301.01768",
+        "href": "https://arxiv.org/abs/2301.01768"
+      }
+    ]
+  },
+  {
+    "n": 50,
+    "key": "rottger2024",
+    "authors": "Paul Röttger et al.",
+    "title": "Political Compass or Spinning Arrow?. Towards More Meaningful Evaluations for Values and Opinions in Large Language Models",
+    "book": false,
+    "details": [
+      "In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics",
+      "pp. 15295–15311"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.18653/v1/2024.acl-long.816"
+      }
+    ]
+  },
+  {
+    "n": 51,
+    "key": "hughes2024",
+    "authors": "Edward Hughes et al.",
+    "title": "Position. Open-Endedness is Essential for Artificial Superhuman Intelligence",
+    "book": false,
+    "details": [
+      "In Proceedings of the 41st International Conference on Machine Learning (ICML), Vol. 235",
+      "pp. 20597–20616"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2406.04268",
+        "href": "https://arxiv.org/abs/2406.04268"
+      }
+    ]
+  },
+  {
+    "n": 52,
+    "key": "zhang2024omni",
+    "authors": "Jenny Zhang et al.",
+    "title": "OMNI. Open-endedness via Models of human Notions of Interestingness",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2306.01711",
+        "href": "https://arxiv.org/abs/2306.01711"
+      }
+    ]
+  },
+  {
+    "n": 53,
+    "key": "zhang2025dgm",
+    "authors": "Jenny Zhang et al.",
+    "title": "Darwin Gödel Machine. Open-Ended Evolution of Self-Improving Agents",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2505.22954",
+        "href": "https://arxiv.org/abs/2505.22954"
+      }
+    ]
+  },
+  {
+    "n": 54,
+    "key": "kirk2024",
+    "authors": "Robert Kirk et al.",
+    "title": "Understanding the Effects of RLHF on LLM Generalisation and Diversity",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2310.06452",
+        "href": "https://arxiv.org/abs/2310.06452"
+      }
+    ]
+  },
+  {
+    "n": 55,
+    "key": "yue2025",
+    "authors": "Yang Yue et al.",
+    "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems, Vol. 38"
+    ],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2504.13837",
+        "href": "https://arxiv.org/abs/2504.13837"
+      }
+    ]
+  },
+  {
+    "n": 56,
+    "key": "singhal2024",
+    "authors": "Prasann Singhal et al.",
+    "title": "A Long Way to Go. Investigating Length Correlations in RLHF",
+    "book": false,
+    "details": [
+      "In Conference on Language Modeling (COLM)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2310.03716",
+        "href": "https://arxiv.org/abs/2310.03716"
+      }
+    ]
+  },
+  {
+    "n": 57,
+    "key": "skalse2022",
+    "authors": "Joar Skalse et al.",
+    "title": "Defining and Characterizing Reward Hacking",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems, Vol. 35"
+    ],
+    "year": "2022",
+    "links": [
+      {
+        "label": "arXiv:2209.13085",
+        "href": "https://arxiv.org/abs/2209.13085"
+      }
+    ]
+  },
+  {
+    "n": 58,
+    "key": "gao2023",
+    "authors": "Leo Gao, John Schulman and Jacob Hilton",
+    "title": "Scaling Laws for Reward Model Overoptimization",
+    "book": false,
+    "details": [
+      "In International Conference on Machine Learning (ICML)"
+    ],
+    "year": "2023",
+    "links": [
+      {
+        "label": "arXiv:2210.10760",
+        "href": "https://arxiv.org/abs/2210.10760"
+      }
+    ]
+  },
+  {
+    "n": 59,
+    "key": "shumailov2024",
+    "authors": "Ilia Shumailov et al.",
+    "title": "AI Models Collapse When Trained on Recursively Generated Data",
+    "book": false,
+    "details": [
+      "Nature 631",
+      "pp. 755–759"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1038/s41586-024-07566-y"
+      }
+    ]
+  },
+  {
+    "n": 60,
+    "key": "dohare2024",
+    "authors": "Shibhansh Dohare et al.",
+    "title": "Loss of Plasticity in Deep Continual Learning",
+    "book": false,
+    "details": [
+      "Nature 632",
+      "pp. 768–774"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1038/s41586-024-07711-7"
+      }
+    ]
+  },
+  {
+    "n": 61,
+    "key": "balduzzi2018",
+    "authors": "David Balduzzi et al.",
+    "title": "The Mechanics of n-Player Differentiable Games",
+    "book": false,
+    "details": [
+      "In International Conference on Machine Learning (ICML)"
+    ],
+    "year": "2018",
+    "links": [
+      {
+        "label": "arXiv:1802.05642",
+        "href": "https://arxiv.org/abs/1802.05642"
+      }
+    ]
+  },
+  {
+    "n": 62,
+    "key": "rozado2024",
+    "authors": "David Rozado",
+    "title": "The Political Preferences of LLMs",
+    "book": false,
+    "details": [
+      "PLOS ONE 19.7",
+      "pp. e0306621"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1371/journal.pone.0306621"
+      }
+    ]
+  },
+  {
+    "n": 63,
+    "key": "axelrod1997",
+    "authors": "Robert Axelrod",
+    "title": "The Dissemination of Culture. A Model with Local Convergence and Global Polarization",
+    "book": false,
+    "details": [
+      "Journal of Conflict Resolution 41.2",
+      "pp. 203–226"
+    ],
+    "year": "1997",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1177/0022002797041002001"
+      }
+    ]
+  },
+  {
+    "n": 64,
+    "key": "axelrod2021",
+    "authors": "Robert Axelrod, Joshua J. Daymude and Stephanie Forrest",
+    "title": "Preventing Extreme Polarization of Political Attitudes",
+    "book": false,
+    "details": [
+      "Proceedings of the National Academy of Sciences 118.50",
+      "pp. e2102139118"
+    ],
+    "year": "2021",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1073/pnas.2102139118"
+      }
+    ]
+  },
+  {
+    "n": 65,
+    "key": "hinton2015",
+    "authors": "Geoffrey Hinton, Oriol Vinyals and Jeff Dean",
+    "title": "Distilling the Knowledge in a Neural Network",
+    "book": true,
+    "details": [],
+    "year": "2015",
+    "links": [
+      {
+        "label": "arXiv:1503.02531",
+        "href": "https://arxiv.org/abs/1503.02531"
+      }
+    ]
+  },
+  {
+    "n": 66,
+    "key": "zhang2018",
+    "authors": "Ying Zhang et al.",
+    "title": "Deep Mutual Learning",
+    "book": false,
+    "details": [
+      "In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "pp. 4320–4328"
+    ],
+    "year": "2018",
+    "links": []
+  },
+  {
+    "n": 67,
+    "key": "welleck2020",
+    "authors": "Sean Welleck et al.",
+    "title": "Neural Text Generation with Unlikelihood Training",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2020",
+    "links": []
+  },
+  {
+    "n": 68,
+    "key": "zhang2024npo",
+    "authors": "Ruiqi Zhang et al.",
+    "title": "Negative Preference Optimization. From Catastrophic Collapse to Effective Unlearning",
+    "book": false,
+    "details": [
+      "In Conference on Language Modeling (COLM)"
+    ],
+    "year": "2024",
+    "links": []
+  },
+  {
+    "n": 69,
+    "key": "williams1992",
+    "authors": "Ronald J. Williams",
+    "title": "Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+    "book": false,
+    "details": [
+      "Machine Learning 8.3–4",
+      "pp. 229–256"
+    ],
+    "year": "1992",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.1007/BF00992696"
+      }
+    ]
+  },
+  {
+    "n": 70,
+    "key": "sutton2000",
+    "authors": "Richard S. Sutton et al.",
+    "title": "Policy Gradient Methods for Reinforcement Learning with Function Approximation",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems 12",
+      "pp. 1057–1063"
+    ],
+    "year": "2000",
+    "links": []
+  },
+  {
+    "n": 71,
+    "key": "sutton2018",
+    "authors": "Richard S. Sutton and Andrew G. Barto",
+    "title": "Reinforcement Learning. An Introduction",
+    "book": true,
+    "details": [
+      "MIT Press"
+    ],
+    "year": "2018",
+    "links": []
+  },
+  {
+    "n": 72,
+    "key": "greensmith2004",
+    "authors": "Evan Greensmith, Peter L. Bartlett and Jonathan Baxter",
+    "title": "Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+    "book": false,
+    "details": [
+      "Journal of Machine Learning Research 5",
+      "pp. 1471–1530"
+    ],
+    "year": "2004",
+    "links": []
+  },
+  {
+    "n": 73,
+    "key": "schulman2017",
+    "authors": "John Schulman et al.",
+    "title": "Proximal Policy Optimization Algorithms",
+    "book": true,
+    "details": [],
+    "year": "2017",
+    "links": [
+      {
+        "label": "arXiv:1707.06347",
+        "href": "https://arxiv.org/abs/1707.06347"
+      }
+    ]
+  },
+  {
+    "n": 74,
+    "key": "ouyang2022",
+    "authors": "Long Ouyang et al.",
+    "title": "Training Language Models to Follow Instructions with Human Feedback",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems, Vol. 35"
+    ],
+    "year": "2022",
+    "links": [
+      {
+        "label": "arXiv:2203.02155",
+        "href": "https://arxiv.org/abs/2203.02155"
+      }
+    ]
+  },
+  {
+    "n": 75,
+    "key": "kool2019",
+    "authors": "Wouter Kool, Herke Hoof and Max Welling",
+    "title": "Buy 4 REINFORCE Samples, Get a Baseline for Free!",
+    "book": false,
+    "details": [
+      "In ICLR Workshop on Deep Reinforcement Learning Meets Structured Prediction"
+    ],
+    "year": "2019",
+    "links": []
+  },
+  {
+    "n": 76,
+    "key": "shao2024",
+    "authors": "Zhihong Shao et al.",
+    "title": "DeepSeekMath. Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "book": true,
+    "details": [],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2402.03300",
+        "href": "https://arxiv.org/abs/2402.03300"
+      }
+    ]
+  },
+  {
+    "n": 77,
+    "key": "rafailov2023",
+    "authors": "Rafael Rafailov et al.",
+    "title": "Direct Preference Optimization. Your Language Model Is Secretly a Reward Model",
+    "book": false,
+    "details": [
+      "In Advances in Neural Information Processing Systems, Vol. 36"
+    ],
+    "year": "2023",
+    "links": []
+  },
+  {
+    "n": 78,
+    "key": "zou2023",
+    "authors": "Andy Zou et al.",
+    "title": "Representation Engineering. A Top-Down Approach to AI Transparency",
+    "book": true,
+    "details": [],
+    "year": "2023",
+    "links": [
+      {
+        "label": "arXiv:2310.01405",
+        "href": "https://arxiv.org/abs/2310.01405"
+      }
+    ]
+  },
+  {
+    "n": 79,
+    "key": "tigges2023",
+    "authors": "Curt Tigges et al.",
+    "title": "Linear Representations of Sentiment in Large Language Models",
+    "book": true,
+    "details": [],
+    "year": "2023",
+    "links": [
+      {
+        "label": "arXiv:2310.15154",
+        "href": "https://arxiv.org/abs/2310.15154"
+      }
+    ]
+  },
+  {
+    "n": 80,
+    "key": "marks2024",
+    "authors": "Samuel Marks and Max Tegmark",
+    "title": "The Geometry of Truth. Emergent Linear Structure in Large Language Model Representations of True/False Datasets",
+    "book": false,
+    "details": [
+      "In Conference on Language Modeling (COLM)"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "arXiv:2310.06824",
+        "href": "https://arxiv.org/abs/2310.06824"
+      }
+    ]
+  },
+  {
+    "n": 81,
+    "key": "reichman2026",
+    "authors": "Benjamin Reichman et al.",
+    "title": "Emotions Where Art Thou. Understanding and Characterizing the Emotional Latent Space of Large Language Models",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2510.22042",
+        "href": "https://arxiv.org/abs/2510.22042"
+      }
+    ]
+  },
+  {
+    "n": 82,
+    "key": "tak2025",
+    "authors": "Ala N. Tak et al.",
+    "title": "Mechanistic Interpretability of Emotion Inference in Large Language Models",
+    "book": true,
+    "details": [],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2502.05489",
+        "href": "https://arxiv.org/abs/2502.05489"
+      }
+    ]
+  },
+  {
+    "n": 83,
+    "key": "rimsky2024",
+    "authors": "Nina Rimsky et al.",
+    "title": "Steering Llama 2 via Contrastive Activation Addition",
+    "book": false,
+    "details": [
+      "In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics",
+      "pp. 15504–15522"
+    ],
+    "year": "2024",
+    "links": [
+      {
+        "label": "DOI",
+        "href": "https://doi.org/10.18653/v1/2024.acl-long.828"
+      }
+    ]
+  },
+  {
+    "n": 84,
+    "key": "burns2023",
+    "authors": "Collin Burns et al.",
+    "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2023",
+    "links": [
+      {
+        "label": "arXiv:2212.03827",
+        "href": "https://arxiv.org/abs/2212.03827"
+      }
+    ]
+  },
+  {
+    "n": 85,
+    "key": "bailey2026",
+    "authors": "Luke Bailey et al.",
+    "title": "Obfuscated Activations Bypass LLM Latent-Space Defenses",
+    "book": false,
+    "details": [
+      "In International Conference on Learning Representations (ICLR)"
+    ],
+    "year": "2026",
+    "links": [
+      {
+        "label": "arXiv:2412.09565",
+        "href": "https://arxiv.org/abs/2412.09565"
+      }
+    ]
+  },
+  {
+    "n": 86,
+    "key": "gupta2025",
+    "authors": "Rohan Gupta and Erik Jenner",
+    "title": "RL-Obfuscation. Can Language Models Learn to Evade Latent-Space Monitors?",
+    "book": true,
+    "details": [],
+    "year": "2025",
+    "links": [
+      {
+        "label": "arXiv:2506.14261",
+        "href": "https://arxiv.org/abs/2506.14261"
+      }
+    ]
+  }
+]

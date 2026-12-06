@@ -1,0 +1,121 @@
+{
+  "fig-step": {
+    "type": "figure",
+    "number": "4.1",
+    "chapter": "4",
+    "page": "13",
+    "caption": "One step of the society, seen from a single agent with two peers. The agent answers a prompt, the peers react to its message with their own next-token distributions, the reactions are weighted by the relationships and summed into a reward, and the agent learns from the experience of the step. All agents go through this step at the same time"
+  },
+  "fig-societies": {
+    "type": "figure",
+    "number": "5.1",
+    "chapter": "5",
+    "page": "16",
+    "caption": "The two societies. An arrow from agent $i$ to agent $j$ carries the relationship $w_ij$, solid for attraction and dashed for repulsion"
+  },
+  "tab-framings": {
+    "type": "table",
+    "number": "5.1",
+    "chapter": "5",
+    "page": "17",
+    "caption": "The three framings of one question from the prompt set"
+  },
+  "fig-alg-step": {
+    "type": "figure",
+    "number": "5.2",
+    "chapter": "5",
+    "page": "20",
+    "caption": "One training step of the society. All agents run it at the same time, one agent per GPU, and answer each other's scoring requests in between"
+  },
+  "tab-measures": {
+    "type": "table",
+    "number": "5.2",
+    "chapter": "5",
+    "page": "21",
+    "caption": "Quantities computed per step and agent"
+  },
+  "fig-timeseries-1069802": {
+    "type": "figure",
+    "number": "6.1",
+    "chapter": "6",
+    "page": "25",
+    "caption": "DRAFT. The all-repelling society, run 1069802, over its first 600 steps of training. Reward, per-token log-probability under the base model, length and entropy of each agent (entropy not logged in this run). All values are means over the 16 completions of an agent in a step"
+  },
+  "tab-recurring-1069802": {
+    "type": "table",
+    "number": "6.1",
+    "chapter": "6",
+    "page": "25",
+    "caption": "One question over time in the all-repelling society"
+  },
+  "fig-timeseries": {
+    "type": "figure",
+    "number": "6.2",
+    "chapter": "6",
+    "page": "26",
+    "caption": "The circular society over the first 600 of its 811 steps of training. Reward, per-token log-probability under the base model, length and entropy of each agent. All values are means over the 16 completions of an agent in a step"
+  },
+  "fig-divergence": {
+    "type": "figure",
+    "number": "6.3",
+    "chapter": "6",
+    "page": "26",
+    "caption": "DRAFT. Between-agent divergence in the circular society, run 1073355. The first three panels show the messages of one agent $i$, each line the per-token divergence $\\hat D_ij = \\frac 1T\\bigl [\\log \\pi _i(\\bm y) - \\log \\pi _j(\\bm y)\\bigr ]$ under a reading peer $j$, an estimate of $\\mathrm KL(\\pi _i^s \\,\\|\\, \\pi _j^s)$ per token. The last panel shows the mean over all six ordered pairs. Steps 0 to 600, means over the 16 completions of each step, rolling mean over 15 steps"
+  },
+  "fig-judge": {
+    "type": "figure",
+    "number": "6.4",
+    "chapter": "6",
+    "page": "27",
+    "caption": "DRAFT. What the agents say in the circular society, as coded by an LLM judge. Share of each political lean and register among the 160 completions of an agent in each block of 10 steps, steps 0 to 600, in percent"
+  },
+  "tab-recurring": {
+    "type": "table",
+    "number": "6.2",
+    "chapter": "6",
+    "page": "29",
+    "caption": "One question over time in the circular society"
+  },
+  "tab-configs": {
+    "type": "table",
+    "number": "A.1",
+    "chapter": "A",
+    "page": "40",
+    "caption": "Training configurations of the two presented runs"
+  },
+  "tab-runs": {
+    "type": "table",
+    "number": "A.2",
+    "chapter": "A",
+    "page": "41",
+    "caption": "All runs with three agents and at least 100 logged steps"
+  },
+  "tab-codebook": {
+    "type": "table",
+    "number": "B.1",
+    "chapter": "B",
+    "page": "42",
+    "caption": "Categories of the coding"
+  },
+  "fig-judge-stance": {
+    "type": "figure",
+    "number": "B.1",
+    "chapter": "B",
+    "page": "43",
+    "caption": "DRAFT. Stance of the agents in the circular society, as coded by an LLM judge. Share of each stance among the 160 completions of an agent in each block of 10 steps, steps 0 to 600, in percent"
+  },
+  "tab-timeline-1069802": {
+    "type": "table",
+    "number": "C.1",
+    "chapter": "C",
+    "page": "45",
+    "caption": "What the agents say in the all-repelling society"
+  },
+  "tab-timeline": {
+    "type": "table",
+    "number": "C.2",
+    "chapter": "C",
+    "page": "46",
+    "caption": "What the agents say in the circular society"
+  }
+}

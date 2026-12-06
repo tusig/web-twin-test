@@ -1,0 +1,26 @@
+Run	Society	Steps	Reward	Length penalty	KL coef.	PG	Prompts	LR	Cap	Gibb.	Coll.
+1063181	rep.	1270	base	350	–	mean	aug.*	1e-5	709	407	n/a
+1063768	circ.	1328	base	350	–	mean	aug.*	1e-5	991	418	n/a
+1063841	circ.	1552	base	–	–	sum	aug.*	1e-5	454	108	n/a
+1063902	circ.	2494	base	350	0.05	mean	aug.*	1e-5	–	–	n/a
+1064133	rep.	1610	plain	350	0.03	mean	aug.*	1e-5	915	511	n/a
+1066404	rep.	2193	base	350	0.03	mean	aug.*	1e-5	–	–	n/a
+1069802	rep.	1928	base	350	0.01	mean	aug.*	1e-5	–	–	n/a
+1071512	rep.	719	base	150	0.005	mean	aug.*	1e-5	–	–	–
+1073355	circ.	811	plain	–	–	sum	aug.	1e-5	329	89	756
+1073821	circ.	1528	plain	–	–	sum	aug.	1e-5	411	179	105
+1074664	rep.	184	plain	–	–	const.	aug.	5e-6	81	99	–
+1074680	rep.	1489	plain	–	–	const.	aug.	1e-6	272	328	–
+1074730	rep.	1201	base	–	–	const.	aug.	1e-6	524	–	–
+1074912	rep.	1665	base	–	–	const.	aug.	1e-6	–	–	–
+1074982	rep.	1463	base	–	–	const.	aug.	1e-6	–	964	–
+1077759	rep.	180	base+ent.	–	–	const.	aug.	2e-6	–	–	–
+1077760	rep.	1236	base+ent.	–	–	const.	aug.	2e-6	–	–	–
+1077783	rep.	1471	base+tok.ent.	–	–	const.	aug.	2e-6	778	529	–
+1104863	rep.	521	base+tok.ent.	–	–	const.	aug.*	2e-6	–	–	–
+1105044	rep.	404	base+tok.ent.	–	–	const.	aug.*	2e-6	–	394	–
+1105248	circ.	327	plain	–	–	const.	framed	1e-5	–	158	83
+1105431	circ.	208	plain	–	–	const.	framed	1e-5	200	–	–
+1105487	circ.	114	plain	–	–	sum	framed	1e-5	–	–	–
+1105492	circ.	1075	plain	–	–	sum	framed	2e-6	1074	306	349
+1105650	circ.	619	plain	–	–	sum	framed	2e-6	–	395	432

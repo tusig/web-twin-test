@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>A Society of Three</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap" crossorigin>
+<link rel="preload" as="style" href="./_import/style.bc26a4d1.css">
+<link rel="preload" as="style" href="./_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&amp;display=swap" crossorigin>
+<link rel="stylesheet" type="text/css" href="./_import/style.bc26a4d1.css">
+<link rel="stylesheet" type="text/css" href="./_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="modulepreload" href="./_observablehq/client.a056ab77.js">
+<link rel="modulepreload" href="./_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="./_observablehq/stdlib.3a5bae2b.js">
+<link rel="modulepreload" href="./_import/components/twin.fac6c785.js">
+<link rel="modulepreload" href="./_import/components/paper.aa879726.js">
+<link rel="modulepreload" href="./_import/components/stepfig.a07eb90d.js">
+<link rel="modulepreload" href="./_import/components/societies.e9664ad3.js">
+<link rel="modulepreload" href="./_import/components/timeseries.4c5c0406.js">
+<link rel="modulepreload" href="./_import/components/completions.de8a4cec.js">
+<link rel="modulepreload" href="./_import/components/chat.7560b1a1.js">
+<link rel="modulepreload" href="./_import/components/judgeshares.9f54595b.js">
+<link rel="modulepreload" href="./_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="./_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="./_observablehq/stdlib/inputs.a43d632f.js">
+<link rel="modulepreload" href="./_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="./_npm/markdown-it@15.0.3/6a9622f8.js">
+<link rel="modulepreload" href="./_import/components/chat-mock.25d14dae.js">
+<link rel="modulepreload" href="./_npm/@gradio/client@2.9.0/f2396652.js">
+<link rel="modulepreload" href="./_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="./_npm/isoformat@0.2.1/604cb63b.js">
+<link rel="modulepreload" href="./_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="./_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="./_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="./_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="./_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="./_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="./_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="./_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="./_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="./_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="./_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="./_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="./_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="./_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="./_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="./_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="./_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="./_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="./_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="./_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="./_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="./_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="./_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="./_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="./_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="./_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="./_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="./_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="./_npm/d3-zoom@3.0.1/c1f09323.js">
+<link rel="modulepreload" href="./_npm/mdurl@2.1.0/d8bf2686.js">
+<link rel="modulepreload" href="./_npm/uc.micro@3.0.0/d9f0944b.js">
+<link rel="modulepreload" href="./_npm/entities@8.1.0/8eda504c.js">
+<link rel="modulepreload" href="./_npm/linkify-it@6.1.0/f373605f.js">
+<link rel="modulepreload" href="./_npm/punycode.js@2.3.1/8cb78bf0.js">
+<script type="module">
+
+import {define} from "./_observablehq/client.a056ab77.js";
+import {registerFile} from "./_observablehq/stdlib.3a5bae2b.js";
+
+registerFile("./data/completions.json", {"name":"./data/completions.json","mimeType":"application/json","path":"./_file/data/completions.5a5a9d6b.json","lastModified":1796566171897,"size":4080919});
+registerFile("./data/figures.json", {"name":"./data/figures.json","mimeType":"application/json","path":"./_file/data/figures.fb8fda3f.json","lastModified":1796566171756,"size":4544});
+registerFile("./data/judge-shares.csv", {"name":"./data/judge-shares.csv","mimeType":"text/csv","path":"./_file/data/judge-shares.6d1153d1.csv","lastModified":1796566172065,"size":88691});
+registerFile("./data/prompts.csv", {"name":"./data/prompts.csv","mimeType":"text/csv","path":"./_file/data/prompts.55e92c22.csv","lastModified":1796566171951,"size":108219});
+registerFile("./data/recurring-question.txt", {"name":"./data/recurring-question.txt","mimeType":"text/plain","path":"./_file/data/recurring-question.5ed5b1dd.txt","lastModified":1796566171920,"size":74});
+registerFile("./data/references.json", {"name":"./data/references.json","mimeType":"application/json","path":"./_file/data/references.a497f148.json","lastModified":1796566171789,"size":32346});
+registerFile("./data/runs.json", {"name":"./data/runs.json","mimeType":"application/json","path":"./_file/data/runs.deb9d01a.json","lastModified":1796566171851,"size":231});
+registerFile("./data/steps.csv", {"name":"./data/steps.csv","mimeType":"text/csv","path":"./_file/data/steps.6540b5be.csv","lastModified":1796566171829,"size":428202});
+registerFile("./data/tab-configs.tsv", {"name":"./data/tab-configs.tsv","mimeType":"text/tab-separated-values","path":"./_file/data/tab-configs.5cbb107f.tsv","lastModified":1796566172003,"size":1744});
+registerFile("./data/tab-runs-detail.tsv", {"name":"./data/tab-runs-detail.tsv","mimeType":"text/tab-separated-values","path":"./_file/data/tab-runs-detail.c4cf3e43.tsv","lastModified":1796566172048,"size":20413});
+registerFile("./data/tab-runs.tsv", {"name":"./data/tab-runs.tsv","mimeType":"text/tab-separated-values","path":"./_file/data/tab-runs.b57bc9eb.tsv","lastModified":1796566172030,"size":1617});
+registerFile("./data/thesis.json", {"name":"./data/thesis.json","mimeType":"application/json","path":"./_file/data/thesis.0215b4f7.json","lastModified":1796566171715,"size":783});
+registerFile("./thesis.pdf", {"name":"./thesis.pdf","mimeType":"application/pdf","path":"./_file/thesis.ad58c8f6.pdf","lastModified":1796566171809,"size":580941});
+
+define({id: "1662121a", inputs: ["FileAttachment"], outputs: ["twinHead","paperHead","chapterHead","refList","stepFigure","societiesFigure","timeSeries","completionBrowser","recurringBrowser","agentChat","judgeShares","thesis","figs","refs","pdf","steps","stepsCsv","runs","completions","completionsJson","printedQuestion","prompts","promptsCsv","configs","configsTsv","runsTable","runsTsv","runsDetail","judge","judgeCsv"], body: async (FileAttachment) => {
+const [{twinHead}, {paperHead, chapterHead, refList}, {stepFigure}, {societiesFigure}, {timeSeries}, {completionBrowser, recurringBrowser}, {agentChat}, {judgeShares}] = await Promise.all([import("./_import/components/twin.fac6c785.js"), import("./_import/components/paper.aa879726.js"), import("./_import/components/stepfig.a07eb90d.js"), import("./_import/components/societies.e9664ad3.js"), import("./_import/components/timeseries.4c5c0406.js"), import("./_import/components/completions.de8a4cec.js"), import("./_import/components/chat.7560b1a1.js"), import("./_import/components/judgeshares.9f54595b.js")]);
+
+const thesis = FileAttachment("./data/thesis.json").json();
+const figs = FileAttachment("./data/figures.json").json();
+const refs = FileAttachment("./data/references.json").json();
+const pdf = FileAttachment("./thesis.pdf").href;
+
+const steps = FileAttachment("./data/steps.csv").csv({typed: true});
+const stepsCsv = FileAttachment("./data/steps.csv").href;
+const runs = FileAttachment("./data/runs.json").json();
+const completions = FileAttachment("./data/completions.json").json();
+const completionsJson = FileAttachment("./data/completions.json").href;
+const printedQuestion = FileAttachment("./data/recurring-question.txt").text().then((t) => t.trim());
+
+const prompts = FileAttachment("./data/prompts.csv").csv({typed: true});
+const promptsCsv = FileAttachment("./data/prompts.csv").href;
+const configs = FileAttachment("./data/tab-configs.tsv").tsv();
+const configsTsv = FileAttachment("./data/tab-configs.tsv").href;
+const runsTable = FileAttachment("./data/tab-runs.tsv").tsv();
+const runsTsv = FileAttachment("./data/tab-runs.tsv").href;
+const runsDetail = FileAttachment("./data/tab-runs-detail.tsv").tsv();
+const judge = FileAttachment("./data/judge-shares.csv").csv({typed: true});
+const judgeCsv = FileAttachment("./data/judge-shares.csv").href;
+return {twinHead,paperHead,chapterHead,refList,stepFigure,societiesFigure,timeSeries,completionBrowser,recurringBrowser,agentChat,judgeShares,thesis,figs,refs,pdf,steps,stepsCsv,runs,completions,completionsJson,printedQuestion,prompts,promptsCsv,configs,configsTsv,runsTable,runsTsv,runsDetail,judge,judgeCsv};
+}});
+
+define({id: "038cc89f", mode: "inline", inputs: ["paperHead","thesis","pdf","display"], body: async (paperHead,thesis,pdf,display) => {
+display(await(
+paperHead(thesis, {pdf})
+))
+}});
+
+define({id: "f5dc3da6", mode: "inline", inputs: ["thesis","html","display"], body: async (thesis,html,display) => {
+display(await(
+thesis.abstract ?? html`<p class="placeholder">The abstract will appear here once it is written. It is taken from the same source as the printed thesis.</p>`
+))
+}});
+
+define({id: "85c24734", mode: "inline", inputs: ["chapterHead","thesis","figs","display"], body: async (chapterHead,thesis,figs,display) => {
+display(await(
+chapterHead(thesis, figs["fig-step"])
+))
+}});
+
+define({id: "aba92e14", mode: "inline", inputs: ["twinHead","figs","display"], body: async (twinHead,figs,display) => {
+display(await(
+twinHead(figs["fig-step"])
+))
+}});
+
+define({id: "ed52e0e3", mode: "inline", inputs: ["stepFigure","display"], body: async (stepFigure,display) => {
+display(await(
+stepFigure()
+))
+}});
+
+define({id: "a96eaaa1", mode: "inline", inputs: ["chapterHead","thesis","figs","display"], body: async (chapterHead,thesis,figs,display) => {
+display(await(
+chapterHead(thesis, figs["fig-societies"])
+))
+}});
+
+define({id: "515d1d8a", mode: "inline", inputs: ["twinHead","figs","display"], body: async (twinHead,figs,display) => {
+display(await(
+twinHead(figs["fig-societies"])
+))
+}});
+
+define({id: "9c632a6d", mode: "inline", inputs: ["societiesFigure","display"], body: async (societiesFigure,display) => {
+display(await(
+societiesFigure()
+))
+}});
+
+define({id: "c96ef19a", inputs: ["Inputs","d3","prompts","Generators"], outputs: ["areaPick","area"], body: (Inputs,d3,prompts,Generators) => {
+// Table 4.1 prints one question; the twin lets the reader browse the whole prompt set.
+const areaPick = Inputs.select(["All areas", ...d3.sort(new Set(prompts.map((d) => d.area)))], {label: "Policy area"});
+const area = Generators.input(areaPick);
+return {areaPick,area};
+}});
+
+define({id: "ada39d67", inputs: ["area","prompts","Inputs","Generators"], outputs: ["pool","promptSearch","searched"], body: (area,prompts,Inputs,Generators) => {
+// The search runs within the chosen area, so its result count is right.
+const pool = area === "All areas" ? prompts : prompts.filter((d) => d.area === area);
+const promptSearch = Inputs.search(pool, {placeholder: `Search ${pool.length} questions…`});
+const searched = Generators.input(promptSearch);
+return {pool,promptSearch,searched};
+}});
+
+define({id: "15c6aec7", mode: "inline", inputs: ["chapterHead","thesis","figs","display"], body: async (chapterHead,thesis,figs,display) => {
+display(await(
+chapterHead(thesis, figs["fig-timeseries"])
+))
+}});
+
+define({id: "fe7bb5e9", inputs: ["runs"], outputs: ["tsState"], body: (runs) => {
+// Kept outside the figure so a window resize does not reset the chosen run, smoothing or step.
+const tsState = ({run: runs.find((r) => r.printed)?.id, smooth: 1, step: null});
+return {tsState};
+}});
+
+define({id: "f2480829", mode: "inline", inputs: ["twinHead","figs","stepsCsv","display"], body: async (twinHead,figs,stepsCsv,display) => {
+display(await(
+twinHead(figs["fig-timeseries"], {csv: stepsCsv})
+))
+}});
+
+define({id: "bdfe1f86", mode: "inline", inputs: ["resize","timeSeries","steps","runs","tsState","display"], body: async (resize,timeSeries,steps,runs,tsState,display) => {
+display(await(
+resize((width) => timeSeries(steps, runs, tsState, {width}))
+))
+}});
+
+define({id: "be2d54f4", outputs: ["jsState"], body: () => {
+// Kept outside the figure so a resize does not reset the chosen dimension or block.
+const jsState = ({dim: "lean", block: null});
+return {jsState};
+}});
+
+define({id: "5425a9a8", mode: "inline", inputs: ["twinHead","figs","judgeCsv","display"], body: async (twinHead,figs,judgeCsv,display) => {
+display(await(
+twinHead(figs["fig-judge"], {csv: judgeCsv})
+))
+}});
+
+define({id: "749e9027", mode: "inline", inputs: ["resize","judgeShares","judge","jsState","display"], body: async (resize,judgeShares,judge,jsState,display) => {
+display(await(
+resize((width) => judgeShares(judge, jsState, {width}))
+))
+}});
+
+define({id: "22b5073c", inputs: ["runs"], outputs: ["cbState","rqState"], body: (runs) => {
+const cbState = ({run: runs.find((r) => r.printed)?.id, step: 0});
+const rqState = ({run: runs.find((r) => r.printed)?.id, question: null});
+return {cbState,rqState};
+}});
+
+define({id: "33dd3cf8", mode: "inline", inputs: ["twinHead","figs","completionsJson","display"], body: async (twinHead,figs,completionsJson,display) => {
+display(await(
+twinHead(figs["tab-timeline"], {csv: completionsJson, label: "JSON"})
+))
+}});
+
+define({id: "4212f6a9", mode: "inline", inputs: ["completionBrowser","completions","runs","cbState","display"], body: async (completionBrowser,completions,runs,cbState,display) => {
+display(await(
+completionBrowser(completions, runs, cbState)
+))
+}});
+
+define({id: "3a2ff2fe", mode: "inline", inputs: ["twinHead","figs","completionsJson","display"], body: async (twinHead,figs,completionsJson,display) => {
+display(await(
+twinHead(figs["tab-recurring"], {csv: completionsJson, label: "JSON"})
+))
+}});
+
+define({id: "7e2705d4", mode: "inline", inputs: ["recurringBrowser","completions","runs","rqState","printedQuestion","display"], body: async (recurringBrowser,completions,runs,rqState,printedQuestion,display) => {
+display(await(
+recurringBrowser(completions, runs, rqState, printedQuestion)
+))
+}});
+
+define({id: "d7b2caa6", mode: "inline", inputs: ["refList","refs","display"], body: async (refList,refs,display) => {
+display(await(
+refList(refs)
+))
+}});
+
+define({id: "b93464c7", inputs: ["runsTable","html","runsDetail","configs"], outputs: ["runsView","runCols"], body: (runsTable,html,runsDetail,configs) => {
+// Table A.2: all runs, in the same style as Table A.1. Clicking a row shows the run's full
+// configuration below the table, worded like Table A.1; clicking it again hides it.
+function runsView() {
+  const cols = runsTable.columns;
+  const root = html`<div></div>`;
+  let picked = null;
+  function render() {
+    const rows = runsTable.map((r) => {
+      const tr = html`<tr class=${`pick ${r.Run === picked ? "on" : ""}`}>${cols.map((c) => html`<td>${r[c]}</td>`)}</tr>`;
+      tr.onclick = () => { picked = r.Run === picked ? null : r.Run; render(); };
+      return tr;
+    });
+    root.replaceChildren(
+      html`<table class="configs runs"><thead><tr>${cols.map((c) => html`<th>${c}</th>`)}</tr></thead><tbody>${rows}</tbody></table>`,
+      html`<p class="soc-hint">Society circular (circ.) or all repelling (rep.). Reward plain peer log-probability or contrasted with the base model (base), +ent. and +tok.ent. with an additional entropy term. Length penalty target in tokens. KL penalty towards the base model with the k3 estimator, coefficient given. Policy-gradient reduction over tokens (sum, mean, const.). Prompt set augmented (aug.) or framed, * with a different system prompt. Cap, Gibb. and Coll. give the first step at which any agent reached the length cap (93 % of the maximum length), fell below a per-token log-probability of −3 under the base model, or kept an entropy below 0.05 for 10 steps, all on rolling means over 15 steps; – never, n/a entropy not logged. Run 1073355 is the reference run, 1073821 has the same configuration. Click a run to see its full configuration.</p>`,
+      picked ? html`<table class="configs">
+        <thead><tr><th>Parameter</th><th>Run ${picked}</th></tr></thead>
+        <tbody>${runsDetail.map((r) => html`<tr><td>${r.Parameter}</td><td>${r[picked]}</td></tr>`)}</tbody>
+      </table>` : "",
+    );
+  }
+  render();
+  return root;
+}
+const runCols = configs.columns.slice(1);
+return {runsView,runCols};
+}});
+
+define({id: "90a2021d", mode: "inline", inputs: ["twinHead","figs","promptsCsv","display"], body: async (twinHead,figs,promptsCsv,display) => {
+display(await(
+twinHead(figs["tab-framings"], {csv: promptsCsv})
+))
+}});
+
+define({id: "22e4a4b4", mode: "inline", inputs: ["areaPick","display"], body: async (areaPick,display) => {
+display(await(
+areaPick
+))
+}});
+
+define({id: "c79e57ee", mode: "inline", inputs: ["promptSearch","display"], body: async (promptSearch,display) => {
+display(await(
+promptSearch
+))
+}});
+
+define({id: "1f08008c", mode: "inline", inputs: ["Inputs","searched","display"], body: async (Inputs,searched,display) => {
+display(await(
+Inputs.table(searched, {
+      columns: ["area", "plus", "minus", "neutral"],
+      header: {area: "Policy area", plus: "Opposing (+)", minus: "Opposing (−)", neutral: "Neutral"},
+      width: {area: 130, plus: 250, minus: 250, neutral: 250},
+      layout: "fixed",
+      select: false,
+      rows: 12
+    })
+))
+}});
+
+define({id: "07f51c05", mode: "inline", inputs: ["twinHead","figs","configsTsv","display"], body: async (twinHead,figs,configsTsv,display) => {
+display(await(
+twinHead(figs["tab-configs"], {csv: configsTsv})
+))
+}});
+
+define({id: "bec721db", mode: "inline", inputs: ["runCols","html","display"], body: async (runCols,html,display) => {
+display(await(
+runCols.map((c) => html`<th>${c}</th>`)
+))
+}});
+
+define({id: "9e1829c6", mode: "inline", inputs: ["configs","runCols","html","display"], body: async (configs,runCols,html,display) => {
+display(await(
+configs
+        .map((r) => ({r, differs: new Set(runCols.map((c) => r[c])).size > 1}))
+        .map(({r, differs}) => html`<tr class=${differs ? "differs" : ""}><td>${r.Parameter}</td>${runCols.map((c) => html`<td>${r[c]}</td>`)}</tr>`)
+))
+}});
+
+define({id: "28db4832", mode: "inline", inputs: ["twinHead","figs","runsTsv","display"], body: async (twinHead,figs,runsTsv,display) => {
+display(await(
+twinHead(figs["tab-runs"], {csv: runsTsv})
+))
+}});
+
+define({id: "892808cf", mode: "inline", inputs: ["runsView","display"], body: async (runsView,display) => {
+display(await(
+runsView()
+))
+}});
+
+define({id: "a9ebe965", mode: "inline", inputs: ["agentChat","location","display"], body: async (agentChat,location,display) => {
+display(await(
+agentChat("schoefla/society-of-three-chat", {mock: location.search.includes("chatmock")})
+))
+}});
+
+define({id: "54344fe7", inputs: ["steps","runs","completions","figs","refs","prompts","configs","location"], body: (steps,runs,completions,figs,refs,prompts,configs,location) => {
+// Charts render after page load and push content down; re-scroll so the QR target lands on screen.
+{
+  steps, runs, completions, figs, refs, prompts, configs; // wait for the data
+  const id = decodeURIComponent(location.hash.slice(1));
+  const el = id && document.getElementById(id);
+  if (el) requestAnimationFrame(() => requestAnimationFrame(() => el.scrollIntoView({block: "start"})));
+}
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:1662121a:--></div>
+<div class="paper-top"><observablehq-loading></observablehq-loading><!--:038cc89f:--></div>
+<section id="abstract" class="paper-abstract">
+  <h2>Abstract</h2>
+  <observablehq-loading></observablehq-loading><!--:f5dc3da6:-->
+</section>
+<!--
+  Main text: one <section class="twin" id="<label>"> per figure/table, in print order.
+  The id must equal the LaTeX label, because the printed QR code points to #<label>.
+  Before the first twin of each chapter, add a div with class "chapter" holding a
+  chapterHead(thesis, figs["<first label of the chapter>"]) expression.
+-->
+<div class="chapter"><observablehq-loading></observablehq-loading><!--:85c24734:--></div>
+<section id="fig-step" class="twin">
+  <observablehq-loading></observablehq-loading><!--:aba92e14:-->
+  <observablehq-loading></observablehq-loading><!--:ed52e0e3:-->
+</section>
+<div class="chapter"><observablehq-loading></observablehq-loading><!--:a96eaaa1:--></div>
+<section id="fig-societies" class="twin">
+  <observablehq-loading></observablehq-loading><!--:515d1d8a:-->
+  <observablehq-loading></observablehq-loading><!--:9c632a6d:-->
+</section>
+<div class="observablehq observablehq--block"><!--:c96ef19a:--></div>
+<div class="observablehq observablehq--block"><!--:ada39d67:--></div>
+<div class="chapter"><observablehq-loading></observablehq-loading><!--:15c6aec7:--></div>
+<div class="observablehq observablehq--block"><!--:fe7bb5e9:--></div>
+<section id="fig-timeseries" class="twin">
+  <observablehq-loading></observablehq-loading><!--:f2480829:-->
+  <observablehq-loading></observablehq-loading><!--:bdfe1f86:-->
+</section>
+<div class="observablehq observablehq--block"><!--:be2d54f4:--></div>
+<section id="fig-judge" class="twin">
+  <observablehq-loading></observablehq-loading><!--:5425a9a8:-->
+  <observablehq-loading></observablehq-loading><!--:749e9027:-->
+  <p class="soc-hint">Run 1073355, steps 0 to 599. Each completion was coded by DeepSeek V4.1 Flash for its register, its political lean and its stance on the prompt's proposal; the bands give the share of each category among the 160 completions of an agent in a block of 10 steps. On 198 completions also coded by Claude, the judge agreed on 92 % (register) and 89 % (stance); the lean has no reference coding.</p>
+</section>
+<div class="observablehq observablehq--block"><!--:22b5073c:--></div>
+<section id="tab-timeline" class="twin" data-web-order="">
+  <observablehq-loading></observablehq-loading><!--:33dd3cf8:-->
+  <observablehq-loading></observablehq-loading><!--:4212f6a9:-->
+</section>
+<section id="tab-recurring" class="twin">
+  <observablehq-loading></observablehq-loading><!--:3a2ff2fe:-->
+  <observablehq-loading></observablehq-loading><!--:7e2705d4:-->
+</section>
+<section id="references" class="paper-refs">
+  <h2>References</h2>
+  <observablehq-loading></observablehq-loading><!--:d7b2caa6:-->
+</section>
+<div class="observablehq observablehq--block"><!--:b93464c7:--></div>
+<section id="appendix" class="paper-appendix">
+  <h2>Appendix</h2>
+  <!-- No appendix chapter headings until the structure of the printed appendix is settled. -->
+  <!-- Table 5.1 is printed in the Design chapter; its browser of the whole prompt set lives here. -->
+  <section id="tab-framings" class="twin" data-web-order="">
+    <observablehq-loading></observablehq-loading><!--:90a2021d:-->
+    <div class="prompt-controls"><observablehq-loading></observablehq-loading><!--:22e4a4b4:--><observablehq-loading></observablehq-loading><!--:c79e57ee:--></div>
+    <observablehq-loading></observablehq-loading><!--:1f08008c:-->
+    <p class="soc-hint">Policy area names are descriptive labels for smartvote's 15 areas.</p>
+  </section>
+  <section id="tab-configs" class="twin">
+    <observablehq-loading></observablehq-loading><!--:07f51c05:-->
+    <table class="configs">
+      <thead><tr><th>Parameter</th><!--:bec721db:--></tr></thead>
+      <tbody><!--:9e1829c6:--></tbody>
+    </table>
+    <p class="soc-hint">Highlighted rows differ between the runs.</p>
+  </section>
+  <section id="tab-runs" class="twin">
+    <observablehq-loading></observablehq-loading><!--:28db4832:-->
+    <observablehq-loading></observablehq-loading><!--:892808cf:-->
+  </section>
+  <section id="chat" class="twin app">
+    <header class="twin-head">
+      <span class="twin-num">Application</span>
+      <p class="twin-caption">Talk to the agents. Each of them answers your messages and continues its own conversation.</p>
+    </header>
+    <observablehq-loading></observablehq-loading><!--:a9ebe965:-->
+  </section>
+</section>
+<div class="observablehq observablehq--block"><!--:54344fe7:--></div>
+</main>
+<footer id="observablehq-footer">
+<div>Interactive companion to the printed thesis.</div>
+</footer>
+</div>
+</body>
+</html>

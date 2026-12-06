@@ -1,0 +1,26 @@
+{
+  "title": "A Society of Three",
+  "subtitle": "Peer-Log-Probability Reward Signals and Co-Evolving Language Models",
+  "type": "Master Thesis",
+  "author": "Flavio Righetti",
+  "supervisors": [
+    "Martin Schüle"
+  ],
+  "institute": "Institute of Computational Life Sciences",
+  "university": "Zurich University of Applied Sciences",
+  "abstract": null,
+  "chapters": {
+    "1": "Introduction",
+    "2": "Background and Related Work",
+    "3": "Related Work",
+    "4": "A Learning Society of Language Models",
+    "5": "Experimental Design",
+    "6": "Results",
+    "7": "Discussion",
+    "8": "Conclusion and Future Work",
+    "A": "Training Configurations",
+    "B": "Coding by an LLM Judge",
+    "C": "Excerpts of the Completions",
+    "D": "Declaration of Originality"
+  }
+}
